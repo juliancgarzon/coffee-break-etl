@@ -1,4 +1,4 @@
-# ☕ Coffee Break - Data Warehouse & ETL Process
+# ☕ Coffee Break 03 - Data Warehouse & ETL Process
 
 Este proyecto implementa un proceso **ETL (Extract, Transform, Load)** automatizado para una cadena de cafeterías. El objetivo es centralizar los datos operativos de archivos CSV en un **Data Warehouse** diseñado bajo un modelo en estrella (Star Schema) para facilitar el análisis de negocio (BI).
 
