@@ -1,0 +1,101 @@
+id_transaccion;fecha_venta;hora_venta;id_cliente;nombre_cliente;tipo_cliente;producto;categoria;cantidad;precio_unitario;total_venta;forma_pago;punto_venta
+T001;2026-03-01;08:30:00;C101;Juan Perez;Frecuente;Tinto;Café;2;2500;5000;Efectivo;Sede Central
+T002;2026-03-01;09:15:00;C102;Maria Lopez;Ocasional;Empanada;Snacks;1;3000;3000;Transferencia;Sede Central
+T003;2026-03-01;10:00:00;C103;Carlos Ruiz;Frecuente;Jugo;;;4500;0;QR;Sede Central
+T004;2026-03-01;10:45:00;C101;Juan Perez;Frecuente;tinto;cafe;5;2500;12500;efectivo;Sede Central
+T005;2026-03-02;08:00:00;C104;Ana Gomez;Ocasional;Papas;Snacks;2;error;6000;Tarjeta;Sede Central
+T006;2026-02-30;14:20:00;C105;Luis Perez;Frecuente;Granizado;Bebidas;1;5500;5500;Efectivo;Sede Central
+T007;2026-03-02;15:30:00;C102;Maria Lopez;Ocasional;Capuccino;Café;1;6500;6500;Tarjeta;Sede Central
+T008;2026-03-02;16:10:00;C106;Elena Mar;Frecuente;TINTO;CAFÉ;3;2500;7500;Efectivo;Sede Norte
+T009;2026-03-03;07:45:00;;;;Pan de Bono;Snacks;4;2200;8800;Efectivo;Sede Central
+T010;2026-03-03;08:20:00;C101;Juan Perez;Frecuente;Tinto;Café;1;2500;2500;QR;Sede Central
+T011;2026-03-03;09:00:00;C107;Rosa Diaz;Ocasional;Pastel;Snacks;2;3500;7000;Efectivo;Sede Norte
+T012;2026-03-03;10:15:00;C108;Pedro Infante;Frecuente;Americano;Café;1;4000;4000;Efectivo;Sede Central
+T013;2026-03-04;07:30:00;C103;Carlos Ruiz;Frecuente;Aromatica;Bebidas;;2500;2500;Transferencia;Sede Central
+T014;2026-03-04;08:45:00;C101;Juan Perez;Frecuente;Empanada;Snacks;2;3000;6000;Efectivo;Sede Central
+T015;2026-03-04;11:20:00;C109;Marta Sanchez;Ocasional;Milo Frio;Bebidas;1;5500;5500;Tarjeta;Sede Norte
+T016;2026-03-04;15:00:00;C102;Maria Lopez;Ocasional;Tinto;Café;2;2500;5000;QR;Sede Central
+T017;2026-03-05;08:10:00;C105;Luis Perez;Frecuente;Croissant;Snacks;1;4000;4000;Efectivo;Sede Central
+T018;2026-03-05;09:30:00;C110;Hugo Silva;Frecuente;Tinto;Café;3;2500;7500;Efectivo;Sede Norte
+T019;2026-03-05;14:00:00;C104;Ana Gomez;Ocasional;Jugo;Bebidas;2;4500;9000;Tarjeta;Sede Central
+T020;2026-03-05;16:45:00;C106;Elena Mar;Frecuente;Papas;Snacks;1;3000;3000;Efectivo;Sede Central
+T021;2026-03-06;07:15:00;C101;Juan Perez;Frecuente;Tinto;Café;1;2500;2500;Efectivo;Sede Central
+T022;2026-03-06;08:50:00;C108;Pedro Infante;Frecuente;Capuccino;Café;2;6500;13000;Transferencia;Sede Central
+T023;2026-03-06;10:30:00;C111;Lina Tejeiro;Ocasional;Empanada;Snacks;3;3000;9000;QR;Sede Norte
+T024;2026-03-06;13:10:00;C102;Maria Lopez;Ocasional;Tinto;Café;1;2500;2500;Efectivo;Sede Central
+T025;2026-03-06;15:40:00;C105;Luis Perez;Frecuente;Granizado;Bebidas;2;5500;11000;Tarjeta;Sede Central
+T026;2026-03-07;08:00:00;C101;Juan Perez;Frecuente;Tinto;Café;10;2500;25000;Efectivo;Sede Central
+T027;2026-03-07;09:20:00;C107;Rosa Diaz;Ocasional;Pan de Bono;Snacks;2;2200;4400;Efectivo;Sede Norte
+T028;2026-03-07;11:00:00;C112;Andres Cepeda;Frecuente;Tinto;Café;1;150000;150000;Efectivo;Sede Central
+T029;2026-03-07;14:30:00;C103;Carlos Ruiz;Frecuente;Aromatica;Bebidas;1;2500;2500;Transferencia;Sede Central
+T030;2026-03-07;16:00:00;C109;Marta Sanchez;Ocasional;Muffin;Snacks;1;4500;4500;Tarjeta;Sede Norte
+T031;2026-03-08;08:45:00;C101;Juan Perez;Frecuente;Americano;Café;2;4000;8000;Efectivo;Sede Central
+T032;2026-03-08;10:15:00;C106;Elena Mar;Frecuente;Pastel;Snacks;1;3500;3500;QR;Sede Central
+T033;2026-03-08;12:00:00;C104;Ana Gomez;Ocasional;Tinto;Café;1;2500;2500;Efectivo;Sede Central
+T034;2026-03-08;15:30:00;C110;Hugo Silva;Frecuente;Papas;Snacks;2;3000;6000;Tarjeta;Sede Norte
+T035;2026-03-01;08:30:00;C101;Juan Perez;Frecuente;Tinto;Café;2;2500;5000;Efectivo;Sede Central
+T036;2026-03-01;09:40:00;C113;Laura Acuña;Ocasional;Deditos;Snacks;4;2500;10000;Efectivo;Sede Central
+T037;2026-03-01;11:20:00;C108;Pedro Infante;Frecuente;Capuccino;Café;1;6500;6500;Transferencia;Sede Central
+T038;2026-03-02;07:50:00;C101;Juan Perez;Frecuente;Tinto;Café;1;2500;2500;Efectivo;Sede Central
+T039;2026-03-02;09:10:00;C107;Rosa Diaz;Ocasional;Empanada;Snacks;2;3000;6000;QR;Sede Norte
+T040;2026-03-02;10:50:00;C103;Carlos Ruiz;Frecuente;Americano;Café;1;4000;4000;Efectivo;Sede Central
+T041;2026-03-02;14:15:00;C111;Lina Tejeiro;Ocasional;Granizado;Bebidas;1;5500;5500;Tarjeta;Sede Norte
+T042;2026-03-02;16:30:00;C102;Maria Lopez;Ocasional;Tinto;Café;3;2500;7500;Efectivo;Sede Central
+T043;2026-03-03;07:30:00;C105;Luis Perez;Frecuente;Pan de Bono;Snacks;5;2200;11000;Efectivo;Sede Central
+T044;2026-03-03;09:15:00;C110;Hugo Silva;Frecuente;Americano;Café;1;4000;4000;Efectivo;Sede Norte
+T045;2026-03-03;11:45:00;C104;Ana Gomez;Ocasional;Tinto;Café;2;2500;5000;Transferencia;Sede Central
+T046;2026-03-03;15:00:00;C101;Juan Perez;Frecuente;Pastel;Snacks;1;3500;3500;Efectivo;Sede Central
+T047;2026-03-04;08:00:00;C106;Elena Mar;Frecuente;Capuccino;Café;1;6500;6500;Tarjeta;Sede Central
+T048;2026-03-04;09:30:00;C107;Rosa Diaz;Ocasional;Empanada;Snacks;3;3000;9000;Efectivo;Sede Norte
+T049;2026-03-04;10:45:00;C108;Pedro Infante;Frecuente;Tinto;Café;2;2500;5000;QR;Sede Central
+T050;2026-03-04;14:00:00;C103;Carlos Ruiz;Frecuente;Jugo;Bebidas;1;4500;4500;Efectivo;Sede Central
+T051;2026-03-04;16:20:00;C109;Marta Sanchez;Ocasional;Papas;Snacks;2;3000;6000;Tarjeta;Sede Norte
+T052;2026-03-05;07:45:00;C114;Fabio Rubiano;Ocasional;Tinto;Café;1;2500;2500;Efectivo;Sede Central
+T053;2026-03-05;09:10:00;C110;Hugo Silva;Frecuente;Croissant;Snacks;2;4000;8000;Transferencia;Sede Norte
+T054;2026-03-05;11:30:00;C101;Juan Perez;Frecuente;Tinto;Café;1;2500;2500;Efectivo;Sede Central
+T055;2026-03-05;15:10:00;C102;Maria Lopez;Ocasional;Muffin;Snacks;1;4500;4500;Tarjeta;Sede Central
+T056;2026-03-06;08:20:00;C105;Luis Perez;Frecuente;Americano;Café;2;4000;8000;Efectivo;Sede Central
+T057;2026-03-06;09:50:00;C111;Lina Tejeiro;Ocasional;Tinto;Café;3;2500;7500;QR;Sede Norte
+T058;2026-03-06;11:40:00;C108;Pedro Infante;Frecuente;Pan de Bono;Snacks;4;2200;8800;Efectivo;Sede Central
+T059;2026-03-06;14:30:00;C103;Carlos Ruiz;Frecuente;Tinto;Café;1;2500;2500;Tarjeta;Sede Central
+T060;2026-03-06;16:15:00;C106;Elena Mar;Frecuente;Empanada;Snacks;2;3000;6000;Efectivo;Sede Central
+T061;2026-03-07;07:50:00;C101;Juan Perez;Frecuente;Tinto;Café;2;2500;5000;Efectivo;Sede Central
+T062;2026-03-07;09:40:00;C112;Andres Cepeda;Frecuente;Milo Frio;Bebidas;1;5500;5500;Transferencia;Sede Central
+T063;2026-03-07;11:20:00;C107;Rosa Diaz;Ocasional;Tinto;Café;1;2500;2500;Efectivo;Sede Norte
+T064;2026-03-07;14:10:00;C110;Hugo Silva;Frecuente;Papas;Snacks;3;3000;9000;Tarjeta;Sede Norte
+T065;2026-03-07;16:40:00;C104;Ana Gomez;Ocasional;Tinto;Café;1;2500;2500;Efectivo;Sede Central
+T066;2026-03-08;08:10:00;C101;Juan Perez;Frecuente;Americano;Café;1;4000;4000;QR;Sede Central
+T067;2026-03-08;10:00:00;C108;Pedro Infante;Frecuente;Pastel;Snacks;2;3500;7000;Efectivo;Sede Central
+T068;2026-03-08;12:15:00;C109;Marta Sanchez;Ocasional;Capuccino;Café;1;6500;6500;Tarjeta;Sede Norte
+T069;2026-03-08;14:50:00;C102;Maria Lopez;Ocasional;Tinto;Café;2;2500;5000;Efectivo;Sede Central
+T070;2026-03-08;16:30:00;C105;Luis Perez;Frecuente;Croissant;Snacks;1;4000;4000;Efectivo;Sede Central
+T071;2026-03-01;09:00:00;C115;Jorge Veloza;Ocasional;Tinto;Café;2;2500;5000;Efectivo;Sede Central
+T072;2026-03-01;10:30:00;C106;Elena Mar;Frecuente;Empanada;Snacks;3;3000;9000;Transferencia;Sede Central
+T073;2026-03-02;08:15:00;C101;Juan Perez;Frecuente;Tinto;Café;1;2500;2500;Efectivo;Sede Central
+T074;2026-03-02;09:50:00;C103;Carlos Ruiz;Frecuente;Americano;Café;2;4000;8000;QR;Sede Central
+T075;2026-03-02;11:20:00;C107;Rosa Diaz;Ocasional;Tinto;Café;1;2500;2500;Tarjeta;Sede Norte
+T076;2026-03-02;14:40:00;C110;Hugo Silva;Frecuente;Pan de Bono;Snacks;4;2200;8800;Efectivo;Sede Norte
+T077;2026-03-03;08:00:00;C101;Juan Perez;Frecuente;Tinto;Café;2;2500;5000;Efectivo;Sede Central
+T078;2026-03-03;09:30:00;C108;Pedro Infante;Frecuente;Capuccino;Café;1;6500;6500;Transferencia;Sede Central
+T079;2026-03-03;11:00:00;C104;Ana Gomez;Ocasional;Tinto;Café;3;2500;7500;Efectivo;Sede Central
+T080;2026-03-03;14:20:00;C111;Lina Tejeiro;Ocasional;Pastel;Snacks;1;3500;3500;Tarjeta;Sede Norte
+T081;2026-03-04;08:20:00;C101;Juan Perez;Frecuente;Tinto;Café;1;2500;2500;Efectivo;Sede Central
+T082;2026-03-04;10:10:00;C105;Luis Perez;Frecuente;Americano;Café;2;4000;8000;QR;Sede Central
+T083;2026-03-04;12:00:00;C102;Maria Lopez;Ocasional;Tinto;Café;1;2500;2500;Efectivo;Sede Central
+T084;2026-03-04;15:30:00;C106;Elena Mar;Frecuente;Empanada;Snacks;2;3000;6000;Tarjeta;Sede Central
+T085;2026-03-05;08:45:00;C101;Juan Perez;Frecuente;Tinto;Café;3;2500;7500;Efectivo;Sede Central
+T086;2026-03-05;10:30:00;C103;Carlos Ruiz;Frecuente;Americano;Café;1;4000;4000;Transferencia;Sede Central
+T087;2026-03-05;12:15:00;C107;Rosa Diaz;Ocasional;Tinto;Café;2;2500;5000;Efectivo;Sede Norte
+T088;2026-03-05;14:40:00;C110;Hugo Silva;Frecuente;Papas;Snacks;1;3000;3000;Tarjeta;Sede Norte
+T089;2026-03-06;08:15:00;C101;Juan Perez;Frecuente;Tinto;Café;1;2500;2500;Efectivo;Sede Central
+T090;2026-03-06;09:50:00;C108;Pedro Infante;Frecuente;Capuccino;Café;2;6500;13000;QR;Sede Central
+T091;2026-03-06;11:30:00;C104;Ana Gomez;Ocasional;Tinto;Café;1;2500;2500;Efectivo;Sede Central
+T092;2026-03-06;15:10:00;C111;Lina Tejeiro;Ocasional;Empanada;Snacks;3;3000;9000;Tarjeta;Sede Norte
+T093;2026-03-07;08:30:00;C101;Juan Perez;Frecuente;Tinto;Café;2;2500;5000;Efectivo;Sede Central
+T094;2026-03-07;10:15:00;C105;Luis Perez;Frecuente;Americano;Café;1;4000;4000;Transferencia;Sede Central
+T095;2026-03-07;12:00:00;C102;Maria Lopez;Ocasional;Tinto;Café;3;2500;7500;Efectivo;Sede Central
+T096;2026-03-07;15:40:00;C106;Elena Mar;Frecuente;Pan de Bono;Snacks;2;2200;4400;Tarjeta;Sede Central
+T097;2026-03-08;08:45:00;C101;Juan Perez;Frecuente;Tinto;Café;1;2500;2500;Efectivo;Sede Central
+T098;2026-03-08;10:30:00;C103;Carlos Ruiz;Frecuente;Americano;Café;2;4000;8000;QR;Sede Central
+T099;2026-03-08;12:15:00;C107;Rosa Diaz;Ocasional;Tinto;Café;1;2500;2500;Efectivo;Sede Norte
+T100;2026-03-08;11:00:00;C101;Juan Perez;Frecuente;Muffin;Snacks;1;4500;4500;QR;Sede Norte
